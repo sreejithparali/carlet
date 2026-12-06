@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse the Carlet vehicle range: sedans, SUVs, electric, hybrid, 7-seaters and commercial vehicles.">
+    <title>Vehicles — Carlet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="vehicles.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo" aria-label="Carlet home">
+        <img src="images/logo.png" alt="Carlet" class="logo-image">
+      </a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About us</a>
+        <a class="active" href="vehicles.html">Vehicles</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="button header-cta" href="contact.html">Book a rental <span>↗</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">☰</button>
+    </header>
+    <main>
+      <section class="page-hero wrap">
+        <p class="eyebrow">✳ &nbsp; OUR VEHICLES</p>
+        <h1>Find the right car<br><em>for every journey.</em></h1>
+        <p>Browse our range of sedans, SUVs, electric and hybrid cars, 7-seaters and commercial vehicles.</p>
+      </section>
+
+      <section id="vehicles" class="vehicles vehicles-page wrap">
+        <div class="section-top">
+          <p class="demo-note">Vehicles shown are examples; you may receive a similar model. Availability is confirmed on enquiry.</p>
+          <div class="filters" role="group" aria-label="Filter vehicles">
+            <button class="selected" data-filter="all" aria-pressed="true">All vehicles</button>
+            <button data-filter="sedan" aria-pressed="false">Sedan</button>
+            <button data-filter="suv" aria-pressed="false">SUV</button>
+            <button data-filter="electric" aria-pressed="false">Electric</button>
+            <button data-filter="hybrid" aria-pressed="false">Hybrid</button>
+            <button data-filter="7seater" aria-pressed="false">7 Seater</button>
+            <button data-filter="commercial" aria-pressed="false">Commercial</button>
+          </div>
+        </div>
+        <div class="car-grid" id="vehicle-grid"></div>
+        <div class="show-more-wrap"><button class="show-more" id="show-more" hidden>View all vehicles</button></div>
+        <p class="fleet-note">Not sure which car is right for you?
+          <a href="contact.html">Talk to us ↗</a>
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="logo" href="index.html" aria-label="Carlet home">
+            <img src="images/logo.png" alt="Carlet" class="logo-image">
+          </a>
+          <p>Your journey, your way.<br>A little more freedom in every mile.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html#about">About Carlet</a>
+          <a href="vehicles.html">Our vehicles</a>
+        </div>
+        <div>
+          <h3>Plan your drive</h3>
+          <a href="index.html#faq">Common questions</a>
+          <a href="contact.html">Contact us</a>
+        </div>
+        <div class="footer-last"><span>LET’S GO SOMEWHERE</span>
+          <a href="contact.html">The road is calling. ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Carlet. All rights reserved.</span><span>Designed for the journey ahead.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
