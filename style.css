@@ -9,10 +9,10 @@
 @media (max-width: 450px) { .logo .logo-image { width: 105px; } }
 
 /* Contact page */
-.contact-hero{padding:70px 0 30px;max-width:760px;margin-left:max(48px,calc((100% - 1200px)/2))}
-.contact-hero h1{font-size:clamp(40px,5vw,64px);letter-spacing:-2.5px;margin-bottom:20px}
-.contact-hero h1 em{font-style:normal;color:var(--muted)}
-.contact-hero p:not(.eyebrow){font-size:15px;max-width:520px}
+.page-hero{padding:70px 0 30px;max-width:760px;margin-left:max(48px,calc((100% - 1200px)/2))}
+.page-hero h1{font-size:clamp(40px,5vw,64px);letter-spacing:-2.5px;margin-bottom:20px}
+.page-hero h1 em{font-style:normal;color:var(--muted)}
+.page-hero p:not(.eyebrow){font-size:15px;max-width:520px}
 .contact-section{display:grid;grid-template-columns:1fr 1.5fr;gap:50px;align-items:start;padding-bottom:100px}
 .contact-info{display:grid;gap:16px}
 .info-card{display:flex;gap:18px;align-items:flex-start;border:1px solid var(--line);border-radius:20px;padding:26px 24px;background:#fff}
@@ -33,8 +33,8 @@
 .form-status.success{color:#1c7c3b}
 .form-status.error{color:#c62828}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-@media(max-width:1100px){.contact-hero{margin-left:32px}}
-@media(max-width:780px){.contact-hero{margin-left:20px;padding-top:45px}.contact-section{grid-template-columns:1fr;gap:30px;padding-bottom:65px}.contact-form{padding:24px}.form-row{grid-template-columns:1fr}}
+@media(max-width:1100px){.page-hero{margin-left:32px}}
+@media(max-width:780px){.page-hero{margin-left:20px;padding-top:45px}.contact-section{grid-template-columns:1fr;gap:30px;padding-bottom:65px}.contact-form{padding:24px}.form-row{grid-template-columns:1fr}}
 
 /* Vehicles */
 .car-price span{font-size:12px;color:var(--muted)}
@@ -48,3 +48,8 @@
 .vehicles .section-top{flex-wrap:wrap}
 .vehicles .filters{flex-wrap:wrap}
 @media(max-width:780px){.car-specs{flex-wrap:wrap}}
+
+.vehicles-page{padding-bottom:100px}
+.vehicles-page .section-top{align-items:center;margin-bottom:20px}
+.vehicles-page .demo-note{margin:0;max-width:340px}
+@media(max-width:780px){.vehicles-page{padding-bottom:65px}.vehicles-page .section-top{align-items:start}}
