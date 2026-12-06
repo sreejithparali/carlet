@@ -53,3 +53,22 @@
 .vehicles-page .section-top{align-items:center;margin-bottom:20px}
 .vehicles-page .demo-note{margin:0;max-width:340px}
 @media(max-width:780px){.vehicles-page{padding-bottom:65px}.vehicles-page .section-top{align-items:start}}
+
+/* About page */
+.about-banner{margin-bottom:20px}
+.about-banner img{display:block;width:100%;height:clamp(240px,34vw,440px);object-fit:cover;border-radius:30px}
+.about-copy>p{margin-bottom:16px}
+.mission{background:var(--paper)}
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.mv-grid article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px}
+.mv-grid h3{font-size:22px;letter-spacing:-.6px;margin:22px 0 12px}
+.mv-grid p{font-size:14px;margin:0}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why-grid>div{border:1px solid var(--line);border-radius:20px;padding:30px 24px}
+.why-grid h3{font-size:17px;letter-spacing:-.5px;margin-bottom:12px}
+.why-grid p{font-size:13px;margin:0}
+.about-page-cta{margin-bottom:0}
+@media(max-width:1100px){.why-grid{gap:12px}.why-grid>div{padding:24px 18px}}
+@media(max-width:780px){.mv-grid{grid-template-columns:1fr}.mv-grid article{padding:26px}.why-grid{grid-template-columns:1fr 1fr}.about-banner img{border-radius:22px}.cta{margin-bottom:0}}
+@media(max-width:450px){.why-grid{grid-template-columns:1fr}}
+.mv-grid .feature-icon{width:43px}

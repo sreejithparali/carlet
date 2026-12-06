@@ -19,6 +19,7 @@ Then open http://127.0.0.1:8085/.
 - `index.html`: page content and structure
 - `style.css`: responsive design
 - `app.js`: home page slideshow, mobile navigation, info dialog
+- `about.html`, `site.js`: About us page
 - `vehicles.html`, `vehicles.js`: vehicles page; the vehicle list and category filters are at the top of `vehicles.js`
 - `images/vehicles/`: vehicle photos, one `.jpg` per vehicle (file names listed in `images/vehicles/README.txt`)
 - `contact.html`, `contact.js`, `contact.php`, `contact-config.php`: contact page; recipients and Hostinger SMTP settings are in `contact-config.php`
