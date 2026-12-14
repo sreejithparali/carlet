@@ -2,31 +2,36 @@
 // Vehicles
 // Photos are loaded from images/vehicles/<image>.jpg. Put your own photo there
 // with the same file name; until it exists a placeholder is shown.
-// `fuel` is the figure shown on the Hertz UAE reference page (L/100 km); null = electric.
+// Rates are in AED, excluding 5% VAT: day, week, month.
 // ---------------------------------------------------------------------------
 const vehicles = [
-  { name: 'BYD Qin Plus',          image: 'byd-qin-plus',          kind: 'Compact Sedan – Hybrid',        seats: 5,  fuel: 5,    gear: 'Automatic', cats: ['sedan', 'hybrid'] },
-  { name: 'BYD Sealion 7',         image: 'byd-sealion-7',         kind: 'Premium Sedan – Electric',      seats: 5,  fuel: null, gear: 'Electric',  cats: ['sedan', 'electric'] },
-  { name: 'BYD Song',              image: 'byd-song',              kind: 'Electric SUV',                  seats: 5,  fuel: null, gear: 'Hybrid',    cats: ['suv', 'electric', 'hybrid'] },
-  { name: 'BYD TI 7',              image: 'byd-ti-7',              kind: 'Electric SUV',                  seats: 5,  fuel: null, gear: 'Electric',  cats: ['suv', 'electric'] },
-  { name: 'Honda ZR-V',            image: 'honda-zrv',             kind: 'Mid-size SUV',                  seats: 5,  fuel: 6.8,  gear: 'Automatic', cats: ['suv'] },
-  { name: 'Jeep Grand Cherokee',   image: 'jeep-grand-cherokee',   kind: 'Large SUV',                     seats: 7,  fuel: 11,   gear: 'Automatic', cats: ['suv', '7seater'] },
-  { name: 'Kia Picanto',           image: 'kia-picanto',           kind: 'Mini',                          seats: 5,  fuel: 5,    gear: 'Automatic', cats: [] },
-  { name: 'Volvo XC60',            image: 'volvo-xc60',            kind: 'Premium Mid-size SUV',          seats: 5,  fuel: 10,   gear: 'Automatic', cats: ['suv'] },
-  { name: 'Toyota Camry',          image: 'toyota-camry',          kind: 'Standard Sedan',                seats: 5,  fuel: 8,    gear: 'Automatic', cats: ['sedan'] },
-  { name: 'Toyota Corolla Cross Hybrid', image: 'toyota-corolla-cross-hybrid', kind: 'Compact SUV – Hybrid', seats: 5, fuel: 6,   gear: 'Hybrid',    cats: ['suv', 'hybrid'] },
-  { name: 'Toyota Corolla Cross',  image: 'toyota-corolla-cross-petrol', kind: 'Compact SUV',             seats: 5,  fuel: 8,    gear: 'Automatic', cats: ['suv'] },
-  { name: 'Toyota Corolla',        image: 'toyota-corolla',        kind: 'Compact Sedan',                 seats: 5,  fuel: 6,    gear: 'Automatic', cats: ['sedan'] },
-  { name: 'Toyota Fortuner',       image: 'toyota-fortuner',       kind: '7-Seater SUV',                  seats: 7,  fuel: 10,   gear: 'Automatic', cats: ['suv', '7seater'] },
-  { name: 'Toyota Hiace Panel Van', image: 'toyota-hiace-panel-van', kind: 'Light Commercial Vehicle',    seats: 12, fuel: 11,   gear: 'Manual',    cats: ['commercial'] },
-  { name: 'Toyota Hilux',          image: 'toyota-hilux',          kind: 'Light Commercial Vehicle',      seats: 5,  fuel: 8,    gear: 'Manual',    cats: ['commercial'] },
-  { name: 'Toyota Land Cruiser',   image: 'toyota-land-cruiser',   kind: 'Luxury Full-size SUV',          seats: 7,  fuel: 12,   gear: 'Automatic', cats: ['suv', '7seater'] },
-  { name: 'Toyota Prado',          image: 'toyota-prado',          kind: 'Luxury Full-size SUV',          seats: 7,  fuel: 11,   gear: 'Automatic', cats: ['suv', '7seater'] },
-  { name: 'Toyota Raize',          image: 'toyota-raize',          kind: 'Mid-size SUV',                  seats: 5,  fuel: 5,    gear: 'Automatic', cats: ['suv'] },
-  { name: 'Toyota RAV4',           image: 'toyota-rav4',           kind: 'Mid-size SUV',                  seats: 5,  fuel: 8,    gear: 'Automatic', cats: ['suv'] },
-  { name: 'Toyota Yaris',          image: 'toyota-yaris',          kind: 'Economy Sedan',                 seats: 5,  fuel: 5,    gear: 'Automatic', cats: ['sedan'] },
-  { name: 'Urban Cruiser',         image: 'urban-cruiser',         kind: 'Small SUV',                     seats: 5,  fuel: 8,    gear: 'Automatic', cats: ['suv'] },
-  { name: 'Volvo XC90',            image: 'volvo-xc90',            kind: 'Luxury Full-size SUV',          seats: 7,  fuel: 9,    gear: 'Automatic', cats: ['suv', '7seater'] }
+  { name: 'Mitsubishi Attrage', year: 2021, image: 'mitsubishi-attrage', kind: 'Sedan', seats: 5, day: 75, week: 500, month: 1400, cats: ['sedan'] },
+  { name: 'Kia Picanto', year: 2022, image: 'kia-picanto', kind: 'Hatchback', seats: 5, day: 80, week: 600, month: 1500, cats: ['sedan'] },
+  { name: 'Kia Pegas', year: 2026, image: 'kia-pegas', kind: 'Sedan', seats: 5, day: 100, week: 600, month: 1900, cats: ['sedan'] },
+  { name: 'Nissan Sunny', year: 2023, image: 'nissan-sunny', kind: 'Sedan', seats: 5, day: 80, week: 550, month: 1500, cats: ['sedan'] },
+  { name: 'Nissan Sunny', year: 2026, image: 'nissan-sunny-2026', kind: 'Sedan', seats: 5, day: 110, week: 600, month: 1850, cats: ['sedan'] },
+  { name: 'Hyundai Accent', year: 2022, image: 'hyundai-accent', kind: 'Sedan', seats: 5, day: 100, week: 600, month: 1650, cats: ['sedan'] },
+  { name: 'Toyota Yaris', year: 2022, image: 'toyota-yaris', kind: 'Sedan', seats: 5, day: 100, week: 600, month: 1650, cats: ['sedan'] },
+  { name: 'JAC S3', year: 2024, image: 'jac-s3', kind: 'SUV', seats: 5, day: 140, week: 850, month: 1850, cats: ['suv'] },
+  { name: 'Kaiyi X3 Pro', year: 2025, image: 'kaiyi-x3-pro', kind: 'SUV', seats: 5, day: 140, week: 850, month: 2000, cats: ['suv'] },
+  { name: 'Toyota Corolla', year: 2024, image: 'toyota-corolla', kind: 'Sedan', seats: 5, day: 150, week: 900, month: 2100, cats: ['sedan'] },
+  { name: 'Mazda 6', year: 2025, image: 'mazda-6', kind: 'Sedan', seats: 5, day: 170, week: 1100, month: 3150, cats: ['sedan'] },
+  { name: 'Toyota Camry', year: 2024, image: 'toyota-camry', kind: 'Sedan', seats: 5, day: 180, week: 1000, month: 2800, cats: ['sedan'] },
+  { name: 'Renault Duster', year: 2026, image: 'renault-duster', kind: 'SUV', seats: 5, day: 150, week: 1000, month: 2500, cats: ['suv'] },
+  { name: 'MG ZS', year: 2025, image: 'mg-zs', kind: 'SUV', seats: 5, day: 150, week: 1000, month: 2300, cats: ['suv'] },
+  { name: 'Toyota Raize', year: 2026, image: 'toyota-raize', kind: 'SUV', seats: 5, day: 180, week: 1100, month: 2900, cats: ['suv'] },
+  { name: 'Kia Seltos', year: 2023, image: 'kia-seltos', kind: 'SUV', seats: 5, day: 170, week: 1200, month: 2800, cats: ['suv'] },
+  { name: 'Mitsubishi Xpander', year: 2024, image: 'mitsubishi-xpander', kind: '7-Seater', seats: 7, day: 200, week: 1100, month: 2500, cats: ['7seater'] },
+  { name: 'MG RX8', year: 2023, image: 'mg-rx8', kind: '7-Seater SUV', seats: 7, day: 350, week: 2000, month: 3800, cats: ['suv', '7seater'] },
+  { name: 'Toyota Fortuner', year: 2026, image: 'toyota-fortuner', kind: '7-Seater SUV', seats: 7, day: 350, week: 2000, month: 4500, cats: ['suv', '7seater'] },
+  { name: 'GAC GS8', year: 2024, image: 'gac-gs8', kind: '7-Seater SUV', seats: 7, day: 400, week: 2100, month: 4600, cats: ['suv', '7seater'] },
+  { name: 'Audi A3', year: 2024, image: 'audi-a3', kind: 'Luxury Sedan', seats: 5, day: 300, week: 1700, month: 4500, cats: ['sedan', 'luxury'] },
+  { name: 'Toyota Land Cruiser', year: 2023, image: 'toyota-land-cruiser', kind: 'Luxury SUV', seats: 7, day: 700, week: 4000, month: 10500, cats: ['suv', '7seater', 'luxury'] },
+  { name: 'Nissan Patrol', year: 2026, image: 'nissan-patrol', kind: 'Luxury SUV', seats: 7, day: 700, week: 4500, month: 11900, cats: ['suv', '7seater', 'luxury'] },
+  { name: 'BMW X1', year: 2023, image: 'bmw-x1', kind: 'Luxury SUV', seats: 5, day: 300, week: 1750, month: 6500, cats: ['suv', 'luxury'] },
+  { name: 'Mercedes-Benz E 200', year: 2023, image: 'mercedes-e200', kind: 'Luxury Sedan', seats: 5, day: 500, week: 3000, month: 8000, cats: ['sedan', 'luxury'] },
+  { name: 'Mercedes-Benz S-Class', year: 2026, image: 'mercedes-s-class', kind: 'Luxury Sedan', seats: 5, day: 1800, week: 10500, month: 29000, cats: ['sedan', 'luxury'] },
+  { name: 'Range Rover', year: 2025, image: 'range-rover', kind: 'Luxury SUV', seats: 5, day: 1700, week: 10500, month: 29000, cats: ['suv', 'luxury'] }
 ];
 
 const PLACEHOLDER = 'images/vehicles/placeholder.svg';
@@ -37,14 +42,16 @@ let selectedFilter = 'all';
 let expanded = false;
 
 function vehicleCard(v) {
-  const fuel = v.fuel === null ? '⚡ EV' : `⛽ ${v.fuel} L/100 km`;
-  const enquiry = 'contact.html?vehicle=' + encodeURIComponent(v.name);
+  const label = `${v.name} ${v.year}`;
+  const enquiry = 'contact.html?vehicle=' + encodeURIComponent(label);
+  const rate = (title, value) => `<div><small>${title}</small><strong>${value.toLocaleString('en-US')}</strong></div>`;
   return `<article class="car-card">
-    <div class="car-photo"><img src="images/vehicles/${v.image}.jpg" alt="${v.name}" loading="lazy"></div>
+    <div class="car-photo"><img src="images/vehicles/${v.image}.jpg" alt="${label}" loading="lazy"></div>
     <span class="car-category">${v.kind}</span>
     <h3>${v.name}</h3>
-    <div class="car-specs"><span>♙ ${v.seats} seats</span><span>⚙ ${v.gear}</span><span>${fuel}</span></div>
-    <div class="car-price"><span>Ask for today’s rate</span><a href="${enquiry}" aria-label="Enquire about the ${v.name}">↗</a></div>
+    <div class="car-specs"><span>${v.year} model</span><span>♙ ${v.seats} seats</span></div>
+    <div class="car-rates">${rate('Day', v.day)}${rate('Week', v.week)}${rate('Month', v.month)}</div>
+    <div class="car-price"><span>AED · 5% VAT extra</span><a href="${enquiry}" aria-label="Enquire about the ${label}">↗</a></div>
   </article>`;
 }
 

@@ -72,3 +72,6 @@
 @media(max-width:780px){.mv-grid{grid-template-columns:1fr}.mv-grid article{padding:26px}.why-grid{grid-template-columns:1fr 1fr}.about-banner img{border-radius:22px}.cta{margin-bottom:0}}
 @media(max-width:450px){.why-grid{grid-template-columns:1fr}}
 .mv-grid .feature-icon{width:43px}
+
+.car-rates{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:16px;text-align:center}.car-rates div{background:var(--paper);border-radius:10px;padding:10px 4px}.car-rates small{display:block;font-size:10px;color:var(--muted);text-transform:uppercase}.car-rates strong{font-family:Manrope,sans-serif;font-size:16px}
+.rental-terms{margin-top:45px;background:var(--paper);border-radius:22px;padding:28px}.rental-terms h2{font-size:22px;letter-spacing:-.5px;margin-bottom:14px}.rental-terms ul{margin:0;padding-left:18px;line-height:2;font-size:13px}
